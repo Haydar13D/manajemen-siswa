@@ -16,9 +16,9 @@ Route::post('/register', [AuthController::class, 'register']);
 // DASHBOARD
 Route::get('/dashboard', function () {
     return view('dashboard');
-})->middleware('auth');
+})->middleware('auth')->name('dashboard');
 
-// CRUD SISWA → Hanya Admin
+// CRUD SISWA → Hanya Admin update 
 Route::group([], function () {
     Route::resource('siswa', SiswaController::class);
 })->middleware(['auth', 'role:admin']);

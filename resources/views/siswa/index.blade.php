@@ -2,8 +2,10 @@
 
 @section('content')
 <div class="card p-4">
-    <a href="{{ route('siswa.create') }}" class="btn btn-primary mb-3">+ Tambah Siswa</a>
-
+    <div class="mb-3 d-flex jsutify-conten-between">
+        <a href="{{ route('dashboard') }}" class="btn btn-secondary">Kembali</a>    
+        <a href="{{ route('siswa.create') }}" class="btn btn-primary mb-3">+ Tambah Siswa</a>
+    </div>
     <table class="table table-bordered">
         <tr>
             <th>ID</th>
